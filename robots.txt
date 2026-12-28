@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-Disallow: /research.html
 Sitemap: https://teacherlinin-star.github.io/sitemap.xml
